@@ -6,3 +6,7 @@
 
 <h2>Sample code</h2>
 A few sample programs are available through the right-side combo box.
+
+<h2>References</h2>
+<li>Wikipedia https://en.wikipedia.org/wiki/SYM-1</li>
+<li>Sym 1 manuals, schematics and cards http://retro.hansotten.nl/6502-sbc/synertek-sym-ktm/sym-1/sym-1-manuals-and-ref-cards/</li>

@@ -6,17 +6,18 @@
 
 <h2>Sample code</h2>
 Ten sample programs are available through the right-side combo box, each with a description, instructions and an assembly listing:
-
-<ol>Add two numbers</ol>
-<ol>Hello on the display</ol>
-<ol>Scrolling message</ol>
-<ol>Hex counter</ol>
-<ol>Show key codes</ol>
-<ol>Drive the LEDs yourself</ol>
-<ol>Keypad organ (uses the beeper)</ol>
-<ol>Bouncing light on port A</ol>
-<ol>Interrupt-driven clock</ol>
-<ol>Electronic die</ol>
+<ol type="1">
+<li>Add two numbers</li>
+<li>Hello on the display</li>
+<li>Scrolling message</li>
+<li>Hex counter</li>
+<li>Show key codes</li>
+<li>Drive the LEDs yourself</li>
+<li>Keypad organ (uses the beeper)</li>
+<li>Bouncing light on port A</li>
+<li>Interrupt-driven clock</li>
+<li>Electronic die</li>
+</ol>
 
 <h2>References</h2>
 <li>Wikipedia https://en.wikipedia.org/wiki/SYM-1</li>

@@ -5,7 +5,18 @@
 <img src="https://github.com/spaganini/Sym1ulator/blob/e72e86be85e92368e4e06abd5e8f7f251b7100f3/Sym1lator%20v.%200.1.png">
 
 <h2>Sample code</h2>
-A few sample programs are available through the right-side combo box.
+Ten sample programs are available through the right-side combo box, each with a description, instructions and an assembly listing:
+
+<ol>Add two numbers</ol>
+<ol>Hello on the display</ol>
+<ol>Scrolling message</ol>
+<ol>Hex counter</ol>
+<ol>Show key codes</ol>
+<ol>Drive the LEDs yourself</ol>
+<ol>Keypad organ (uses the beeper)</ol>
+<ol>Bouncing light on port A</ol>
+<ol>Interrupt-driven clock</ol>
+<ol>Electronic die</ol>
 
 <h2>References</h2>
 <li>Wikipedia https://en.wikipedia.org/wiki/SYM-1</li>

@@ -10,3 +10,4 @@ A few sample programs are available through the right-side combo box.
 <h2>References</h2>
 <li>Wikipedia https://en.wikipedia.org/wiki/SYM-1</li>
 <li>Sym 1 manuals, schematics and cards http://retro.hansotten.nl/6502-sbc/synertek-sym-ktm/sym-1/sym-1-manuals-and-ref-cards/</li>
+<li>A huge collections of papers, code and examples https://6502.org/trainers/synertek/</li>
